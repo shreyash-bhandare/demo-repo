@@ -1,0 +1,11 @@
+Sample Text File 2: Daily Task List
+
+DAILY TASK LIST
+
+1.  Review today’s priorities.
+2.  Complete the most important task.
+3.  Take a short break.
+4.  Check messages and respond where needed.
+5.  Review completed work before the end of the day.
+
+Status: Sample data only.

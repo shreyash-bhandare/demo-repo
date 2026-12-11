@@ -1,0 +1,7 @@
+Sample Text File 1: Welcome Note
+
+Welcome! This is the first sample text file.
+
+It contains a short welcome message, a few simple sentences, and
+plain-text formatting. You can use it to test opening, reading, editing,
+or searching text files.
